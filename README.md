@@ -1,9 +1,11 @@
 # Vipul Dadhich
 
-**Senior Solution Architect · Fintech & Crypto CTO · ERP, Commerce & AI Systems**
-Dubai, United Arab Emirates
+**Serial Entrepreneur · CEO · CTO · CIO**
+2× VC-funded ($1M each) · 15+ years of engineering leadership · 10 years in the USA · Dubai, UAE
 
-15+ years and 1,200+ projects across Adobe Commerce (Magento), Shopify, BigCommerce, Salesforce, SAP, Oracle NetSuite, EDI, payments, trading systems, and AI. Programs for HP, Electronic Arts, NEJM, Unilever, FedEx Cross Border, and JB Hi-Fi.
+`Gap Analyzer` `Business Continuity` `Solution-Oriented Thinker` `Low-Latency Delivery Networks` `High-Frequency Execution`
+
+1,200+ projects across Adobe Commerce (Magento), Shopify, BigCommerce, Salesforce, SAP, Oracle NetSuite, EDI, payments, trading systems, and AI. Programs for HP, Electronic Arts, NEJM, Unilever, FedEx Cross Border, and JB Hi-Fi.
 
 **Portfolio:** [vipulgary.github.io/vipuldadhich](https://vipulgary.github.io/vipuldadhich/)
 
