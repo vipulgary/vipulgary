@@ -1,0 +1,31 @@
+# Vipul Dadhich
+
+**Senior Solution Architect · Fintech & Crypto CTO · ERP, Commerce & AI Systems**
+Dubai, United Arab Emirates
+
+15+ years and 1,200+ projects across Adobe Commerce (Magento), Shopify, BigCommerce, Salesforce, SAP, Oracle NetSuite, EDI, payments, trading systems, and AI. Programs for HP, Electronic Arts, NEJM, Unilever, FedEx Cross Border, and JB Hi-Fi.
+
+**Portfolio:** [vipulgary.github.io/vipuldadhich](https://vipulgary.github.io/vipuldadhich/)
+
+## Whitepapers
+
+- [Automation Market Intelligence](https://vipulgary.github.io/vipuldadhich/whitepapers/automation-market-intelligence/)
+- [ERP-Connected Commerce](https://vipulgary.github.io/vipuldadhich/whitepapers/erp-connected-commerce/)
+- [Zero-Downtime Commerce Re-platforming](https://vipulgary.github.io/vipuldadhich/whitepapers/zero-downtime-commerce-replatforming/)
+- [Headless Commerce & Performance Engineering](https://vipulgary.github.io/vipuldadhich/whitepapers/headless-commerce-performance/)
+- [All whitepapers](https://vipulgary.github.io/vipuldadhich/whitepapers/)
+
+## Selected case studies
+
+- [HP Parts Store: Adobe Commerce re-platform](https://vipulgary.github.io/vipuldadhich/case-studies/hp-parts-store/)
+- [Salesforce Financial Services, Service & Data Cloud](https://vipulgary.github.io/vipuldadhich/case-studies/salesforce-financial-services-cloud/)
+- [NEJM subscription, billing & medical society commerce](https://vipulgary.github.io/vipuldadhich/case-studies/nejm-subscription-billing/)
+- [FedEx Cross Border: shipping to 255 countries](https://vipulgary.github.io/vipuldadhich/case-studies/fedex-cross-border-commerce/)
+- [Oracle NetSuite Bridge](https://vipulgary.github.io/vipuldadhich/case-studies/oracle-netsuite-bridge/)
+- [SheaMoisture (Unilever): 50% GCP cost reduction](https://vipulgary.github.io/vipuldadhich/case-studies/sheamoisture-unilever-optimization/)
+- [All case studies](https://vipulgary.github.io/vipuldadhich/case-studies/) · [Projects](https://vipulgary.github.io/vipuldadhich/projects/)
+
+## Connect
+
+- LinkedIn: [vipul-dadhich](https://www.linkedin.com/in/vipul-dadhich-97142659/)
+- Email: [vipul.dadhich@gmail.com](mailto:vipul.dadhich@gmail.com)
