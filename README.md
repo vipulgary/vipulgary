@@ -1,6 +1,7 @@
 # Vipul Dadhich
 
 **Serial Entrepreneur · CEO · CTO · CIO**
+
 2× VC-funded ($1M each) · 15+ years of engineering leadership · 10 years in the USA · Dubai, UAE
 
 `Gap Analyzer` `Business Continuity` `Solution-Oriented Thinker` `Low-Latency Delivery Networks` `High-Frequency Execution`
