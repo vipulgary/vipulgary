@@ -30,6 +30,10 @@
 - [SheaMoisture (Unilever): 50% GCP cost reduction](https://vipulgary.github.io/vipuldadhich/case-studies/sheamoisture-unilever-optimization/)
 - [All case studies](https://vipulgary.github.io/vipuldadhich/case-studies/) · [Projects](https://vipulgary.github.io/vipuldadhich/projects/)
 
+## Open source
+
+- [terraform-zero-downtime-autoscaling](https://github.com/vipulgary/terraform-zero-downtime-autoscaling): generic AWS module with zero-downtime rolling refresh, target-tracking autoscaling, and off-hours scheduling
+
 ## Connect
 
 - LinkedIn: [vipul-dadhich](https://www.linkedin.com/in/vipul-dadhich-97142659/)
