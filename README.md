@@ -1,6 +1,6 @@
 # Vipul Dadhich
 
-**Serial Entrepreneur – Entire C-Suite – Experience as CEO, CTO, CIO**
+**Serial Entrepreneur – C-Suite – Experience as CEO, CTO, CIO**
 
 2× VC-funded ($1M each) · 15+ years of engineering leadership · 10 years in the USA · Dubai, UAE
 
